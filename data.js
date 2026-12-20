@@ -1,5 +1,5 @@
 window.FLIGHT_DATA = {
-  "lastUpdated": "2026-12-19T16:12:45.284278+00:00",
+  "lastUpdated": "2026-12-20T16:14:34.325375+00:00",
   "config": {
     "origin": "SFO",
     "destinations": [
@@ -184,6 +184,6 @@ window.FLIGHT_DATA = {
   ],
   "stats": {
     "lowestEver": 4268.0,
-    "checkCount": 196
+    "checkCount": 197
   }
 };
