@@ -1,11 +1,11 @@
 window.FLIGHT_DATA = {
-  "lastUpdated": "2026-12-24T16:13:16.166400+00:00",
+  "lastUpdated": "2026-12-25T16:15:39.003164+00:00",
   "config": {
     "origin": "SFO",
     "destinations": [
+      "GVA",
       "BRU",
-      "AMS",
-      "GVA"
+      "AMS"
     ],
     "cabin": "BUSINESS",
     "passengers": 2,
@@ -184,6 +184,6 @@ window.FLIGHT_DATA = {
   ],
   "stats": {
     "lowestEver": 4268.0,
-    "checkCount": 201
+    "checkCount": 202
   }
 };
